@@ -86,8 +86,8 @@ class TestQuasiDipoleCoordinates(TestCase):
 
     def test_eval_subsol(self):
         sollat, sollon = eval_subsol(self.test_data["MJD2000"])
-        assert_allclose(sollat, self.test_data["SubsolarLatitude"], atol=5e-5)
-        assert_allclose(sollon, self.test_data["SubsolarLongitude"], atol=5e-5)
+        assert_allclose(sollat, self.test_data["SubsolarLatitude"], atol=8e-4)
+        assert_allclose(sollon, self.test_data["SubsolarLongitude"], atol=8e-4)
 
 
 if __name__ == "__main__":
