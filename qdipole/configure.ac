@@ -1,4 +1,4 @@
-AC_INIT([qdipole],[0.6.0])
+AC_INIT([qdipole],[0.6.1])
 
 # get the C compiler
 AC_PROG_CC
