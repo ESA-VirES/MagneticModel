@@ -12,8 +12,8 @@ EOX IT Services GmbH, Vienna, Austria
 CHANGE LOG
 ----------
 
-2026-12-01 - 0.6.0.a Patch
- - fixing expected test results for MLT tests
+2026-12-01 - 0.6.1 Patch
+ - fixing expected test results for MLT and Subsol tests
 
 2024-12-15 - 0.6.0 Update
  - further increasing the file path size limit to 1023 characters
