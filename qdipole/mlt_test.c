@@ -67,7 +67,7 @@ int main(int argc, char* argv[])
         printf("#%i\n", i+1);
         printf("    time:  %g\n", time[i]);
         printf("    qdlon: %g\n", qdlon[i]);
-        printf("    mlt:   %g\n", mlt[i]);
+        printf("    mlt:   %.4f\n", mlt[i]);
     }
 
     return 0;

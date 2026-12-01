@@ -5,11 +5,11 @@
 #2
     time:  0
     qdlon: 90
-    mlt:   0.870876
+    mlt:   0.8709
 #3
     time:  0
     qdlon: 180
-    mlt:   6.87088
+    mlt:   6.8709
 #4
     time:  0
     qdlon: -90
@@ -21,11 +21,11 @@
 #6
     time:  5923.25
     qdlon: 0
-    mlt:   1.04839
+    mlt:   1.0484
 #7
     time:  5923.5
     qdlon: 0
-    mlt:   7.02049
+    mlt:   7.0205
 #8
     time:  5923.75
     qdlon: 0
@@ -37,7 +37,7 @@
 #10
     time:  7122.5
     qdlon: 0
-    mlt:   6.81346
+    mlt:   6.8135
 #11
     time:  8949
     qdlon: 0
@@ -45,4 +45,4 @@
 #12
     time:  10775.5
     qdlon: 0
-    mlt:   6.80662
+    mlt:   6.8066
