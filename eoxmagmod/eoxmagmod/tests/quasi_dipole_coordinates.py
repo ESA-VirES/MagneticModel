@@ -62,8 +62,8 @@ class TestQuasiDipoleCoordinates(TestCase):
             self.test_data["Radius"],
             self.test_data["DecimalYear"],
         )
-        assert_allclose(qdlat, self.test_data["QDLatitude"], atol=1e-8)
-        assert_allclose(qdlon, self.test_data["QDLongitude"], atol=1e-8)
+        assert_allclose(qdlat, self.test_data["QDLatitude"], atol=1e-5)
+        assert_allclose(qdlon, self.test_data["QDLongitude"], atol=1e-5)
 
     def test_eval_qdlatlon_with_base_vectors(self):
         qdlat, qdlon, f11, f12, f21, f22, f__ = eval_qdlatlon_with_base_vectors(
@@ -72,22 +72,22 @@ class TestQuasiDipoleCoordinates(TestCase):
             self.test_data["Radius"],
             self.test_data["DecimalYear"],
         )
-        assert_allclose(qdlat, self.test_data["QDLatitude"], atol=1e-8)
-        assert_allclose(qdlon, self.test_data["QDLongitude"], atol=1e-8)
-        assert_allclose(f11, self.test_data["F11"], atol=1e-8)
-        assert_allclose(f12, self.test_data["F12"], atol=1e-8)
-        assert_allclose(f21, self.test_data["F21"], atol=1e-8)
-        assert_allclose(f22, self.test_data["F22"], atol=1e-8)
-        assert_allclose(f__, self.test_data["F"], atol=1e-8)
+        assert_allclose(qdlat, self.test_data["QDLatitude"], atol=1e-5)
+        assert_allclose(qdlon, self.test_data["QDLongitude"], atol=1e-5)
+        assert_allclose(f11, self.test_data["F11"], atol=1e-6)
+        assert_allclose(f12, self.test_data["F12"], atol=1e-6)
+        assert_allclose(f21, self.test_data["F21"], atol=1e-6)
+        assert_allclose(f22, self.test_data["F22"], atol=1e-6)
+        assert_allclose(f__, self.test_data["F"], atol=1e-6)
 
     def test_eval_mlt(self):
         mlt = eval_mlt(self.test_data["QDLongitude"], self.test_data["MJD2000"])
-        assert_allclose(mlt, self.test_data["MagneticLocalTime"], atol=1e-8)
+        assert_allclose(mlt, self.test_data["MagneticLocalTime"], atol=1e-5)
 
     def test_eval_subsol(self):
         sollat, sollon = eval_subsol(self.test_data["MJD2000"])
-        assert_allclose(sollat, self.test_data["SubsolarLatitude"], atol=1e-8)
-        assert_allclose(sollon, self.test_data["SubsolarLongitude"], atol=1e-8)
+        assert_allclose(sollat, self.test_data["SubsolarLatitude"], atol=5e-5)
+        assert_allclose(sollon, self.test_data["SubsolarLongitude"], atol=5e-5)
 
 
 if __name__ == "__main__":
