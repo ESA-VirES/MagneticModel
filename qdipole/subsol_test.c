@@ -64,8 +64,8 @@ int main(int argc, char* argv[])
     {
         printf("#%i\n", i+1);
         printf("    time:  %.12g\n", time[i]);
-        printf("    sbsllat: %g\n", sbsllat[i]);
-        printf("    sbsllon: %g (%g)\n", sbsllon[i], 360.0 * (0.5 - fmod(time[i], 1.0)));
+        printf("    sbsllat: %.4f\n", sbsllat[i]);
+        printf("    sbsllon: %.4f (%.4f)\n", sbsllon[i], 360.0 * (0.5 - fmod(time[i], 1.0)));
     }
 
     return 0;
