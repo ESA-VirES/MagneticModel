@@ -17,7 +17,7 @@ package:
 
 source:
   - url: https://spdf.gsfc.nasa.gov/pub/software/cdf/dist/{{ file_version }}/unix/{{ file_version }}-dist-cdf.tar.gz
-    sha256: 1e338d1ce2fd0695aac33e5a323eb71a7c85385143611ea3ecb05e764f6baa77
+    sha256: a88e81594a0fab745e56f23f633fadfd2f568bd1ee0e3b6214b37ed72aa247d0
 
 requirements:
   build:

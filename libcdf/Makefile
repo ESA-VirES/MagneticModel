@@ -6,7 +6,7 @@ VERSION = 39_2
 DIRNAME = ./cdf$(VERSION)-dist-main/
 FILENAME = ./cdf$(VERSION)-dist-cdf.tar.gz
 SOURCE_URL = https://spdf.gsfc.nasa.gov/pub/software/cdf/dist/cdf$(VERSION)/linux/cdf$(VERSION)-dist-cdf.tar.gz
-MD5CHECKSUM = 461424d4ae3890379512dd5c9592d38a
+MD5CHECKSUM = 0cfcc6dda7688153c77123ec94f5d321
 INSTALLDIR ?= /usr/local/cdf
 
 all: build
